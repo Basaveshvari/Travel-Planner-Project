@@ -27,7 +27,7 @@ searchBtn.addEventListener('click', () => {
 loginBtn.addEventListener('click', () => loginForm.classList.add('active'));
 formClose.addEventListener('click', () => loginForm.classList.remove('active'));
 
-// Swiper Init
+// SWIPER 
 new Swiper(".home-slider", {
   loop: true,
   autoplay: { delay: 2500, disableOnInteraction: false },
@@ -38,14 +38,72 @@ new Swiper(".review-slider", {
   spaceBetween: 10,
   loop: true,
   autoplay: { delay: 2500, disableOnInteraction: false },
-  breakpoints: { 640: { slidesPerView: 1 }, 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } },
+  breakpoints: {
+    640: { slidesPerView: 1 },
+    768: { slidesPerView: 2 },
+    1024: { slidesPerView: 3 }
+  },
 });
 
 new Swiper(".brand-slider", {
   spaceBetween: 10,
   loop: true,
   autoplay: { delay: 2500, disableOnInteraction: false },
-  breakpoints: { 450: { slidesPerView: 2 }, 768: { slidesPerView: 3 }, 991: { slidesPerView: 4 }, 1200: { slidesPerView: 5 } },
+  breakpoints: {
+    450: { slidesPerView: 2 },
+    768: { slidesPerView: 3 },
+    991: { slidesPerView: 4 },
+    1200: { slidesPerView: 5 }
+  },
 });
 
+// LOCAL STORAGE 
 
+//  SEARCH STORAGE
+const searchInput = document.querySelector("#search-bar");
+
+// Load previous search
+if (localStorage.getItem("searchValue")) {
+  searchInput.value = localStorage.getItem("searchValue");
+}
+
+// Save search on typing
+searchInput.addEventListener("input", () => {
+  localStorage.setItem("searchValue", searchInput.value);
+});
+
+// LOGIN STORAGE 
+const emailInput = document.querySelector('.login-form-container input[type="email"]');
+const rememberCheckbox = document.querySelector("#remember");
+
+// Load saved email
+if (localStorage.getItem("rememberEmail")) {
+  emailInput.value = localStorage.getItem("rememberEmail");
+  rememberCheckbox.checked = true;
+}
+
+// Save email on submit
+loginForm.querySelector("form").addEventListener("submit", () => {
+  if (rememberCheckbox.checked) {
+    localStorage.setItem("rememberEmail", emailInput.value);
+  } else {
+    localStorage.removeItem("rememberEmail");
+  }
+});
+
+// ---------- BOOKING FORM STORAGE ----------
+const bookingForm = document.querySelector(".book .form");
+const bookingInputs = bookingForm.querySelectorAll("input");
+
+// Load booking data
+bookingInputs.forEach(input => {
+  const savedValue = localStorage.getItem(input.placeholder || input.type);
+  if (savedValue) input.value = savedValue;
+});
+
+// Save booking data
+bookingInputs.forEach(input => {
+  input.addEventListener("input", () => {
+    localStorage.setItem(input.placeholder || input.type, input.value);
+  });
+});
