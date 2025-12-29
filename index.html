@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Planner Website</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div id="menu-bar" class="fas fa-bars"></div>
+    <a href="#" class="logo"><span>T</span>ravel</a>
+
+    <nav class="navbar">
+      <a href="#home" data-search="home">home</a>
+      <a href="#book" data-search="book">book</a>
+      <a href="#packages" data-search="packages">packages</a>
+      <a href="#services" data-search="services">services</a>
+      <a href="#gallery" data-search="gallery">gallery</a>
+      <a href="#review" data-search="review">review</a>
+      <a href="#contact" data-search="contact">contact</a>
+    </nav>
+
+    <div class="icons">
+      <i class="fas fa-search" id="search-btn"></i>
+      <i class="fas fa-user" id="login-btn"></i>
+    </div>
+
+    <!-- Search  -->
+    <div class="search-wrapper">
+      <form class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here..">
+        <label for="search-bar" class="fas fa-search"></label>
+      </form>
+
+      <!-- RESULTS OUTSIDE FORM -->
+      <div class="search-results"></div>
+    </div>
+  </header>
+
+  <!-- Login Form -->
+  <div class="login-form-container">
+    <form>
+      <i class="fas fa-times" id="form-close"></i>
+      <h3>login</h3>
+      <input type="email" class="box" placeholder="enter your email">
+      <input type="password" class="box" placeholder="enter your password">
+      <input type="submit" value="login now" class="btn">
+      <input type="checkbox" id="remember">
+      <label for="remember">remember me</label>
+      <p>forget password? <a href="#">click here</a></p>
+      <p>don't have an account? <a href="#">register now</a></p>
+    </form>
+  </div>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+
+    <div class="swiper home-slider">
+
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide"><img src="images/img1.jpg" alt="Slide 1"></div>
+        <div class="swiper-slide"><img src="images/img2.jpg" alt="Slide 2"></div>
+        <div class="swiper-slide"><img src="images/img3.jpg" alt="Slide 3"></div>
+        <div class="swiper-slide"><img src="images/img4.jpg" alt="Slide 4"></div>
+      </div>
+
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="home-content">
+      <h3>Adventure is Worthwhile</h3>
+      <p>Discover new places with us, adventure awaits!</p>
+      <a href="#" class="btn">discover more</a>
+    </div>
+
+  </section>
+
+
+  <!-- Book Section -->
+  <section class="book" id="book">
+    <h1 class="heading">
+      <span>b</span>
+      <span>o</span>
+      <span>o</span>
+      <span>k</span>
+      <span>n</span>
+      <span>o</span>
+      <span>w</span>
+    </h1>
+
+    <div class="row">
+      <div class="image">
+        <img src="https://i.pinimg.com/736x/c3/c3/ce/c3c3cefd0004ed3fedea8ec0524e61d2.jpg" alt="">
+      </div>
+
+      <form action="" class="form">
+        <div class="inputBox">
+          <h3>where to</h3>
+          <input type="text" placeholder="place name">
+        </div>
+        <div class="inputBox">
+          <h3>how many</h3>
+          <input type="number" placeholder="number of guests">
+        </div>
+        <div class="inputBox">
+          <h3>arrivals</h3>
+          <input type="date">
+        </div>
+        <div class="inputBox">
+          <h3>leaving</h3>
+          <input type="date">
+        </div>
+        <input type="submit" class="btn" value="book now">
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- Packages Section -->
+  <section class="packages" id="packages">
+
+    <h1 class="heading">
+      <span>p</span>
+      <span>a</span>
+      <span>c</span>
+      <span>k</span>
+      <span>a</span>
+      <span>g</span>
+      <span>e</span>
+      <span>s</span>
+    </h1>
+
+    <div class="bos-container">
+
+      <!-- MUMBAI -->
+      <div class="box" data-city="mumbai">
+        <a href="package-mumbai.html">
+          <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/12/6e/7e/3c.jpg">
+        </a>
+        <div class="content">
+          <h3><i class="fas fa-map-marker-alt"></i> Mumbai</h3>
+          <p>Explore the city of dreams.</p>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="price">$90 <span>$120</span></div>
+          <a href="package.html?city=mumbai" class="btn">book now</a>
+        </div>
+      </div>
+
+      <!-- SYDNEY -->
+      <div class="box" data-city="sydney">
+        <a href="package-sydney.html">
+          <img src="https://content.r9cdn.net/rimg/dimg/43/4b/72c43e11-city-2258-16e22333599.jpg">
+        </a>
+        <div class="content">
+          <h3><i class="fas fa-map-marker-alt"></i> Sydney</h3>
+          <p>Harbour city adventures.</p>
+          <div class="stars">★★★★★</div>
+          <div class="price">$95 <span>$130</span></div>
+          <a href="package.html?city=sydney" class="btn">book now</a>
+        </div>
+      </div>
+
+      <!-- EGYPT -->
+      <div class="box" data-city="egypt">
+        <a href="package-egypt.html">
+          <img src="https://thumbs.dreamstime.com/b/egyptian-pyramid-2559249.jpg">
+        </a>
+        <div class="content">
+          <h3><i class="fas fa-map-marker-alt"></i> Egypt</h3>
+          <p>Ancient pyramids & history.</p>
+          <div class="stars">★★★★★</div>
+          <div class="price">$110 <span>$150</span></div>
+          <a href="package.html?city=egypt" class="btn">book now</a>
+        </div>
+      </div>
+
+      <!-- PARIS -->
+      <div class="box" data-city="paris">
+        <a href="package-paris.html">
+          <img src="https://www.grayline.com/wp-content/uploads/2025/04/shutterstock_2464630783-scaled.jpg">
+        </a>
+        <div class="content">
+          <h3><i class="fas fa-map-marker-alt"></i> Paris</h3>
+          <p>City of love.</p>
+          <div class="stars">★★★★★</div>
+          <div class="price">$100 <span>$140</span></div>
+          <a href="package.html?city=paris" class="btn">book now</a>
+        </div>
+      </div>
+
+      <!-- TOKYO -->
+      <div class="box" data-city="tokyo">
+        <a href="package-tokyo.html">
+          <img src="https://www.amazingtourjp.com/wp-content/uploads/2024/11/4033824_m.jpg">
+        </a>
+        <div class="content">
+          <h3><i class="fas fa-map-marker-alt"></i> Tokyo</h3>
+          <p>Tradition meets technology.</p>
+          <div class="stars">★★★★★</div>
+          <div class="price">$105 <span>$145</span></div>
+          <a href="package.html?city=tokyo" class="btn">book now</a>
+        </div>
+      </div>
+
+      <!-- HAWAII -->
+      <div class="box" data-city="hawaii">
+        <a href="package-hawaii.html">
+          <img
+            src="https://res.cloudinary.com/simpleview/image/upload/v1689645876/clients/hawaii/18001_571f6d47-986f-471f-8a10-ee7fdd87dcbb.jpg">
+        </a>
+        <div class="content">
+          <h3><i class="fas fa-map-marker-alt"></i> Hawaii</h3>
+          <p>Tropical paradise.</p>
+          <div class="stars">★★★★★</div>
+          <div class="price">$120 <span>$160</span></div>
+          <a href="package.html?city=hawaii" class="btn">book now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="services" id="services">
+
+    <h1 class="heading">
+      <span>s</span>
+      <span>e</span>
+      <span>r</span>
+      <span>v</span>
+      <span>i</span>
+      <span>c</span>
+      <span>e</span>
+      <span>s</span>
+    </h1>
+
+    <div class="box-container">
+
+      <div class="box">
+        <i class="fas fa-hotel"></i>
+        <h3>Hotel Booking</h3>
+        <p>Find the best hotels at affordable prices with easy booking options.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-plane"></i>
+        <h3>Flight Booking</h3>
+        <p>Book flights with comfort and convenience, anywhere in the world.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-car"></i>
+        <h3>Car Rentals</h3>
+        <p>Rent a car at your travel destination and explore at your own pace.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-utensils"></i>
+        <h3>Food & Dining</h3>
+        <p>Discover the best restaurants and cuisines wherever you travel.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-map-marked-alt"></i>
+        <h3>Tour Guides</h3>
+        <p>Hire experienced guides to explore the hidden gems of your destination.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-headset"></i>
+        <h3>24/7 Support</h3>
+        <p>Get help anytime during your travel for a smooth and worry-free experience.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="gallery" id="gallery">
+
+    <h1 class="heading">
+      <span>g</span>
+      <span>a</span>
+      <span>l</span>
+      <span>l</span>
+      <span>e</span>
+      <span>r</span>
+      <span>y</span>
+    </h1>
+
+    <div class="box-container">
+      <div class="box">
+        <img src="https://www.shutterstock.com/image-photo/traveler-woman-on-beach-bay-260nw-1945732240.jpg" alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img src="https://img.goodfon.com/wallpaper/big/b/e1/tailand-tropical-sea-boat.webp" alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img
+          src="https://img.freepik.com/free-photo/backpacker-standing-sunrise-viewpoint-ja-bo-village-mae-hong-son-province-thailand_335224-1356.jpg?semt=ais_hybrid&w=740&q=80"
+          alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTzJiSKbG1i_t9W1huZPbJa7HI5X5z7yB-Mg&s" alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img src="https://static.toiimg.com/thumb/msid-81623786,width-400,height-225,resizemode-72/81623786.jpg" alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img src="https://static.toiimg.com/photo/msid-95656512,width-96,height-65.cms" alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img
+          src="https://www.intermiles.com/_next/image?url=https%3A%2F%2Fresources.intermiles.com%2Fiwov-resources%2Fimages%2Fblog%2FOctober2021%2F10-famous-historical-monuments-in-india%2FTaj%20Mahal%2C%20Agra%20320%20x%20332.jpg&w=640&q=75"
+          alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img
+          src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/b2/79/37/solang-valley-manali.jpg?w=500&h=400&s=1"
+          alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <img src="https://d34vm3j4h7f97z.cloudfront.net/original/4X/4/b/e/4be128494248baa5163ee5a3c736055b18bba443.jpeg"
+          alt="">
+        <div class="content">
+          <h3>amazing places</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="review" id="review">
+
+    <h1 class="heading">
+      <span>r</span>
+      <span>e</span>
+      <span>v</span>
+      <span>i</span>
+      <span>e</span>
+      <span>w</span>
+    </h1>
+
+    <div class="swiper review-slider">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="box">
+            <img src="https://www.plenodelafemp.es/wp-content/uploads/2015/04/speaker-1-v2.jpg" alt="">
+            <h3>Jhone Doe</h3>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+              industry’s standard dummy text ever since the 1500s.</p>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="box">
+            <img src="https://canfixit.ca/wp-content/uploads/2020/06/testi-3.jpg" alt="">
+            <h3>Jhone Deo</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua.</p>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <div class="box">
+            <img src="https://nmrehab.org/wp-content/uploads/2016/05/personnel-6-sq.jpg" alt="">
+            <h3>Jhone Deo</h3>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <div class="box">
+            <img
+              src="https://cached.imagescaler.hbpl.co.uk/resize/scaleWidth/1272/cached.offlinehbpl.hbpl.co.uk/news/URP/B4034D5B-B9CD-0FDA-A4A4B94A79E709491-20160616043202649.jpg"
+              alt="">
+            <h3>Jhone Deo</h3>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide">
+          <div class="box">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXwIw4TUNNyavGpNgbeUnWcXS5ixK5Y9wBLo5gIBKqWRtERGay34gjqE-8MvVXhkPV9JA&usqp=CAU"
+              alt="">
+            <h3>Jhone Deo</h3>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="swiper-slide">
+          <div class="box">
+            <img src="https://canfixit.ca/wp-content/uploads/2020/06/testi-3.jpg" alt="">
+            <h3>Jhone Deo</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua.</p>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section class="contact" id="contact">
+
+    <h1 class="heading">
+      <span>c</span>
+      <span>o</span>
+      <span>n</span>
+      <span>t</span>
+      <span>a</span>
+      <span>c</span>
+      <span>t</span>
+    </h1>
+
+    <div class="row">
+
+      <div class="image">
+        <img src="https://www.shutterstock.com/image-vector/airplane-fly-around-planet-earth-600nw-2567547455.jpg"
+          alt="">
+      </div>
+
+      <form action="" class="form">
+
+        <div class="inputBox">
+          <input type="text" placeholder="name">
+          <input type="email" placeholder="name">
+        </div>
+
+        <div class="inputBox">
+          <input type="number" placeholder="number">
+          <input type="text" placeholder="subject">
+        </div>
+
+        <textarea placeholder="message" name="" id="" cols="30" rows="10"></textarea>
+        <input type="submit" class="btn" value="send message">
+      </form>
+
+    </div>
+
+  </section>
+
+  <selection class="brand-container">
+
+    <div class="swipper brand-slider">
+      <div class="swiper-wrapper">\
+
+        <div class="swiper-slide">
+          <img
+            src="https://img.freepik.com/premium-vector/word-vintage-hand-lettering-design-prints-clothes_110464-742.jpg"
+            alt="" width="150" height="150">
+        </div>
+
+        <div class="swiper-slide">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC3-BFZJrIEuG7-92255jWZNQQ8fkGHpc-xw&s" alt=""
+            width="150" height="150">
+        </div>
+
+        <div class="swiper-slide">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnL6rfoAiJBoF_ybPZ8xuPq-rhrLPJECcRsA&s" alt=""
+            width="150" height="150">
+        </div>
+
+        <div class="swiper-slide">
+          <img src="https://www.shutterstock.com/image-vector/cartoon-colour-open-book-pages-260nw-2630626197.jpg"
+            alt="" width="150" height="150">
+        </div>
+
+        <div class="swiper-slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBb5v-hmza7aK70vLxwu6-FC1XHbttobTZGg&s" alt=""
+            width="150" height="150">
+        </div>
+
+        <div class="swiper-slide">
+          <img src="https://www.fouregshop.com/cdn/shop/files/6_1080x.jpg?v=1700255518" alt="" width="150" height="150">
+        </div>
+
+      </div>
+    </div>
+
+  </selection>
+
+
+  <section class="footer">
+
+    <div class="box-container">
+
+      <div class="box">
+        <h3>about us</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+      </div>
+
+      <div class="box">
+        <h3>branch locations</h3>
+        <a href="#">india</a>
+        <a href="#">USA</a>
+        <a href="#">japan</a>
+        <a href="#">france</a>
+      </div>
+
+      <div class="box">
+        <h3>quick links</h3>
+        <a href="#">home</a>
+        <a href="#">book</a>
+        <a href="#">packages</a>
+        <a href="#">services</a>
+        <a href="#">gallery</a>
+        <a href="#">review</a>
+        <a href="#">contact</a>
+      </div>
+
+      <div class="box">
+        <h3>follow us</h3>
+        <a href="#">facebook</a>
+        <a href="#">instagram</a>
+        <a href="#">twitter</a>
+        <a href="#">linkedin</a>
+      </div>
+    </div>
+
+    <h1 class="credit">created by <span>mr. web designer </span> ! all rights reserved!</h1>
+  </section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
